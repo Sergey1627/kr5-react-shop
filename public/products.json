@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "title": "Воронка «Мох»",
+    "category": "Заваривание",
+    "price": 1890,
+    "description": "Керамическая воронка на 1–2 чашки. Спиральные рёбра помогают воздуху выходить при проливе.",
+    "badge": "Новинка",
+    "isAvailable": true,
+    "rating": 4.6,
+    "image": "item-1.webp"
+  },
+  {
+    "id": 2,
+    "title": "Сервер «Призма»",
+    "category": "Заваривание",
+    "price": 1490,
+    "description": "Графин из боросиликатного стекла на 500 мл с широким носиком.",
+    "badge": "",
+    "isAvailable": true,
+    "rating": 4.7,
+    "image": "item-2.webp"
+  },
+  {
+    "id": 3,
+    "title": "Чайник «Ручей»",
+    "category": "Заваривание",
+    "price": 4690,
+    "description": "Тонкий носик для точного пролива. Объём 600 мл, корпус из стали.",
+    "badge": "",
+    "isAvailable": true,
+    "rating": 4.8,
+    "image": "item-3.webp"
+  },
+  {
+    "id": 4,
+    "title": "Кофемолка «Шаг»",
+    "category": "Подготовка",
+    "price": 5990,
+    "description": "Стальные жернова и ступенчатая настройка помола для разных способов заваривания.",
+    "badge": "",
+    "isAvailable": true,
+    "rating": 4.9,
+    "image": "item-4.webp"
+  },
+  {
+    "id": 5,
+    "title": "Весы «Грамм»",
+    "category": "Подготовка",
+    "price": 2490,
+    "description": "Точность до 0,1 г и таймер для контроля времени заваривания.",
+    "badge": "Хит",
+    "isAvailable": true,
+    "rating": 4.5,
+    "image": "item-5.webp"
+  },
+  {
+    "id": 6,
+    "title": "Фильтры «Конус»",
+    "category": "Расходники",
+    "price": 590,
+    "description": "Пачка из 40 бумажных фильтров размера 02.",
+    "badge": "",
+    "isAvailable": true,
+    "rating": 4.6,
+    "image": "item-6.webp"
+  },
+  {
+    "id": 7,
+    "title": "Кружка «Песок»",
+    "category": "Посуда",
+    "price": 1190,
+    "description": "Керамическая кружка с рельефной поверхностью, 260 мл.",
+    "badge": "",
+    "isAvailable": true,
+    "rating": 4.7,
+    "image": "item-7.webp"
+  },
+  {
+    "id": 8,
+    "title": "Зерно «Утро»",
+    "category": "Расходники",
+    "price": 1190,
+    "description": "250 г кофе средней обжарки с нотами какао и красного яблока.",
+    "badge": "",
+    "isAvailable": false,
+    "rating": 4.8,
+    "image": "item-8.webp"
+  },
+  {
+    "id": 9,
+    "title": "Ложка «Мера»",
+    "category": "Подготовка",
+    "price": 450,
+    "description": "Мерная ложка из нержавеющей стали для кофе и чая.",
+    "badge": "",
+    "isAvailable": true,
+    "rating": 4.9,
+    "image": "item-9.webp"
+  }
+]
