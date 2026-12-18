@@ -1,0 +1,22 @@
+/* Общие стили рассчитаны на широкий экран. Здесь макеты перестраиваются под меньшие ширины. */
+@media (max-width: 1023px) {
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .catalog-layout { grid-template-columns: 12rem minmax(0, 1fr); }
+}
+@media (max-width: 767px) {
+  .wrap { width: calc(100% - 2rem); }
+  .site-header { position: static; }
+  .site-header__inner { padding-block: .7rem; gap: .35rem; }
+  .site-nav { flex-basis: 100%; }
+  .site-nav__link { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .hero, .product-detail, .catalog-layout { grid-template-columns: minmax(0, 1fr); }
+  .hero__media img { min-height: 0; max-height: 20rem; }
+  .benefits { grid-template-columns: minmax(0, 1fr); }
+  main { padding-top: 1.6rem; }
+  main > section + section { margin-top: 2.4rem; }
+}
+@media (max-width: 479px) {
+  .product-grid, .order-form { grid-template-columns: minmax(0, 1fr); }
+  .hero, .catalog-layout { gap: .7rem; }
+  .specs { min-width: 21rem; }
+}
